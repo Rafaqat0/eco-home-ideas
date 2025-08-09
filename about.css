@@ -1,0 +1,70 @@
+/* about.css - Enhanced Styling for About page */
+
+body {
+  background-color: #f4fdf5; /* light eco green background */
+  color: #333;
+  font-family: 'Inter', sans-serif;
+}
+
+.page-title {
+  color: #1d6b3a;
+  font-weight: 700;
+  border-bottom: 3px solid #81c784; /* green underline */
+  padding-bottom: 0.3rem;
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+h3 {
+  color: #1d6b3a;
+  margin-top: 1.5rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.tips-card {
+  border: 2px solid #81c784;
+  background-color: #e9f7ec; /* pale green background for card */
+  border-radius: 8px;
+}
+
+.tips-card h5 {
+  color: #1d6b3a;
+  font-weight: 600;
+}
+
+.tips-card ul {
+  list-style-type: disc;
+  padding-left: 1.2rem;
+}
+
+.tips-card ul li {
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+a {
+  color: #1d6b3a;
+}
+
+a:hover {
+  color: #0e4725;
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #1d6b3a !important;
+}
+
+footer a {
+  color: #d4ecd4 !important;
+}
+
+footer a:hover {
+  color: #fff !important;
+}

@@ -1,0 +1,72 @@
+body {
+  background-color: #fdfcf5;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Headings */
+h1 {
+  color: #2a7a2e;
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 2px solid #ffd54f;
+}
+
+.navbar-brand {
+  color: #2a7a2e !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #444 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #2a7a2e !important;
+}
+
+/* Quick Tips Box */
+.card-title {
+  background-color: #fff8e1;
+  border-left: 5px solid #fbc02d;
+  padding: 0.4rem 0.6rem;
+  margin-bottom: 1rem;
+  color: #795548;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.card {
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card-body li {
+  margin-bottom: 0.4rem;
+  color: #5d4037;
+  transition: background-color 0.3s ease, padding-left 0.3s ease;
+}
+
+.card-body li:hover {
+  background-color: #fff3cd;
+  padding-left: 5px;
+}
+
+/* Footer */
+footer {
+  border-top: 3px solid #ffd54f;
+}
+
+footer a {
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #fbc02d !important;
+}

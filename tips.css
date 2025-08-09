@@ -1,0 +1,72 @@
+body {
+  background-color: #fdfcf5;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Headings */
+h1 {
+  color: #2a7a2e;
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 2px solid #ffd54f;
+}
+
+.navbar-brand {
+  color: #2a7a2e !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #444 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #2a7a2e !important;
+}
+
+/* Tip of the Day Box */
+.daily-tip-box {
+  background-color: #fff8e1;
+  border-left: 5px solid #fbc02d;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.daily-tip-box h5 {
+  color: #2a7a2e;
+}
+
+/* Eco Tips List */
+.eco-tips-list {
+  padding-left: 1.2rem;
+}
+
+.eco-tips-list li {
+  margin-bottom: 0.4rem;
+  color: #5d4037;
+  transition: background-color 0.3s ease, padding-left 0.3s ease;
+}
+
+.eco-tips-list li:hover {
+  background-color: #fff3cd;
+  padding-left: 5px;
+}
+
+/* Footer */
+footer {
+  border-top: 3px solid #ffd54f;
+}
+
+footer a {
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #fbc02d !important;
+}
